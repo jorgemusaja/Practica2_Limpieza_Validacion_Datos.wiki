@@ -14,5 +14,5 @@ Los archivos considerados en esta práctica 02 y repositorio son:
 - Practica02_Limpieza_Validacion_Datos.pdf: El PDF solicitado con las respuestas.  
 - datos_originales.csv: Dataset con los datos originales.  
 - datos_finales.csv: Dataset con los datos finales.  
-- concurso.csv: Dataset con los datos sin el target, para el concurso de Kaggle.  
-- prediccion_concurso.csv: Dataset que contiene las predicciones para el Dataset sin el target.  
+- concurso.csv: Dataset con datos sin target, para el concurso de Kaggle.  
+- prediccion_concurso.csv: Dataset que contiene las predicciones para el Dataset sin target.  
