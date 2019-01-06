@@ -9,9 +9,10 @@ Actualmente trabajo en un órgano adscrito al Ministerio de Educación de mi pa�
 Luego de culminar el master en Data Science ansío poder empezar a dictar clases en alguna universidad, a tiempo parcial, claro; pues me ha despertado el interés en la docencia.
 
 Los archivos considerados en esta práctica 02 y repositorio son:
-- Practica02_Limpieza_Validacion_Datos.Rmd: Un documento RMarkDown para generar el PDF con las respuestas.
-- Practica02_Limpieza_Validacion_Datos.html: El HTML solicitado con las respuestas.
-- Practica02_Limpieza_Validacion_Datos.pdf: El PDF solicitado con las respuestas.
-- train.csv: Dataset proporcionado por Kaggle.
-- test.csv: Dataset proporcionado por Kaggle.
-- prediccion.csv: Dataset que contiene las predicciones para el Dataset test.
+- Practica02_Limpieza_Validacion_Datos.Rmd: Un documento RMarkDown para generar el PDF con las respuestas.  
+- Practica02_Limpieza_Validacion_Datos.html: El HTML solicitado con las respuestas.  
+- Practica02_Limpieza_Validacion_Datos.pdf: El PDF solicitado con las respuestas.  
+- datos_originales.csv: Dataset con los datos originales.  
+- datos_finales.csv: Dataset con los datos finales.  
+- concurso.csv: Dataset con los datos sin el target, para el concurso de Kaggle.  
+- prediccion_concurso.csv: Dataset que contiene las predicciones para el Dataset sin el target.  
